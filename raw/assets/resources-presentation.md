@@ -6,3 +6,4 @@
 
 ## Resources:
 - (Obsidian clipper)[https://obsidian.md/clipper]
+- (github)[https://github.com/taognt/obsidian-test-agoranov.git]: https://github.com/taognt/obsidian-test-agoranov.git

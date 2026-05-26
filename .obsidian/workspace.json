@@ -4,26 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "10c458d585384381",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "d0e0379802da26a3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "raw/assets/resources-presentation.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "resources-presentation"
-            }
-          }
-        ]
-      },
-      {
         "id": "6cbe5bc15574dfe9",
         "type": "tabs",
         "children": [
@@ -110,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "raw/assets/resources-presentation.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Rétrolien pour resources-presentation"
+              "title": "Rétroliens"
             }
           },
           {
@@ -129,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "raw/assets/resources-presentation.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Liens sortants de resources-presentation"
+              "title": "Liens sortants"
             }
           },
           {
@@ -172,13 +150,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "raw/assets/resources-presentation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Plan de resources-presentation"
+              "title": "Plan"
             }
           }
         ]
@@ -199,10 +176,24 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "d0e0379802da26a3",
+  "active": "cc5ae68a184dbb17",
   "lastOpenFiles": [
-    "raw/assets/Mistral AI s’apprête à faire le show au Louvre.md",
+    "wiki/entities/agoranov.md",
+    "wiki/concepts/wiki-agent-second-brain.md",
+    "wiki/sources/resources-presentation-agoranov.md",
+    "wiki/concepts/transformation-ia-entreprise.md",
+    "wiki/concepts/souverainete-numerique.md",
     "raw/assets/resources-presentation.md",
+    "wiki/entities/patrick-pouyvanne.md",
+    "wiki/entities/rodolphe-saade.md",
+    "wiki/entities/emmi-ai.md",
+    "wiki/entities/koyeb.md",
+    "wiki/entities/guillaume-lample.md",
+    "wiki/entities/timothee-lacroix.md",
+    "wiki/entities/arthur-mensch.md",
+    "wiki/entities/mistral-ai.md",
+    "wiki/sources/mistral-ai-now-summit-louvre.md",
+    "raw/assets/Mistral AI s’apprête à faire le show au Louvre.md",
     "Bienvenue.md",
     "Clippings",
     "resources-presentation.md",
@@ -214,20 +205,6 @@
     "wiki/synthesis/pitch-adelia-investisseur.md",
     "wiki/synthesis/ml-et-world-models-adelia.md",
     "wiki/synthesis/fiches-de-poste.md",
-    "wiki/synthesis/dpo-relevance-adelia.md",
-    "wiki/synthesis/architecture-publisher-channel-layer.md",
-    "wiki/synthesis/architecture-agentique-v1.md",
-    "wiki/synthesis/amazon-api-generalisation-adelia.md",
-    "wiki/sources/senior-full-stack-engineer.md",
-    "wiki/sources/publisher-offers.md",
-    "wiki/sources/dossier-bpi-innovup.md",
-    "wiki/sources/database-schemas-publisher.md",
-    "wiki/sources/compound-knowledge.md",
-    "wiki/sources/campaign-scoring.md",
-    "wiki/sources/campaign-management-v2.md",
-    "wiki/sources/audience-sizing-v2.md",
-    "wiki/sources/audience-sizing-rules.md",
-    "wiki/sources/audience-sizing-overview.md",
     "wiki/synthesis",
     "wiki/sources",
     "wiki/entities",
